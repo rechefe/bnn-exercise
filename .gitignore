@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Weights (published outside git)
+checkpoints_bnn/*.pth
+
+# Generated artifacts
+test/vectors/
+test/params_export/
+data/sample_images/
+*.csv
+*.npy
+*.hex
+*.coe
+*.mem
+*.bin
+*.log
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
