@@ -42,7 +42,6 @@ Students must submit:
 
 - Algorithm and interface docs
 - Reference model/training/inference code
-- Optional helper utilities (not student “starter code”)
 
 **Not included:** FPGA RTL, software, or build scripts for the student design—students supply their own.
 
